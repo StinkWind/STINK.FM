@@ -1,33 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
-<title id="title">STINK.FM engineering reference</title>
-<desc id="desc">Ivory technical manual cover with black typography, abstract signal-flow diagram and publication identification.</desc>
-<rect width="960" height="430" fill="#e9e6db"/>
-<g fill="#292b2a" font-family="Arial, Helvetica, sans-serif">
-<text x="42" y="56" font-size="40" font-weight="700" letter-spacing="-1">STINK.FM</text>
-<text x="918" y="35" font-size="13" text-anchor="end" letter-spacing="2">TECHNICAL PUBLICATION</text>
-<text x="918" y="54" font-size="12" text-anchor="end">ST-FM1 / DRAFT REV. 1.00</text>
-<path d="M42 74H918" stroke="#292b2a" stroke-width="2"/>
-<text x="42" y="128" font-size="37" font-weight="700">Digital Sound</text>
-<text x="42" y="168" font-size="37" font-weight="700">Development System</text>
-<text x="44" y="203" font-size="18" letter-spacing="3">FM-1 SERIES</text>
-<text x="44" y="277" font-size="21">Engineering Reference</text>
-<text x="44" y="303" font-size="21">&amp; Operating Instructions</text>
-<text x="44" y="333" font-size="12">Independent developer edition · 2026</text>
-<g stroke="#292b2a" stroke-width="1.2" fill="none">
-<rect x="540" y="110" width="378" height="220"/>
-<path d="M540 139H918 M560 181H630 M710 181H790 M860 181H899 M630 181l-6 -4m6 4l-6 4 M790 181l-6 -4m6 4l-6 4 M899 181l-6 -4m6 4l-6 4"/>
-<rect x="630" y="156" width="80" height="50"/>
-<rect x="790" y="156" width="70" height="50"/>
-<path d="M670 206V238H825V206 M670 238V262 M825 238V262"/>
-<rect x="631" y="262" width="194" height="35"/>
-<path d="M42 363H918"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">STINK.FM — Digital Sound Development System</title>
+<desc id="desc">Vintage Japanese-inspired technical publication masthead for the independent M-VAVE FM-1 development toolkit. Three agent skills, engineering reference and research archive. Sniffy, the pixel skull field-guide mascot, appears alongside a conceptual signal-flow diagram. Draft revision 1.00, 2026.</desc>
+<defs>
+ <pattern id="paper" width="29" height="23" patternUnits="userSpaceOnUse"><path d="M2 4h1 M21 17h1 M12 10h.6 M27 3h.7 M6 21h.7" stroke="#746a54" stroke-width=".7" opacity=".18"/></pattern>
+ <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M-1 1l2-2 M0 6l6-6 M5 7l2-2" stroke="#454139" stroke-width=".6" opacity=".24"/></pattern>
+</defs>
+<rect width="1200" height="500" fill="#ece3cc"/>
+<rect width="1200" height="500" fill="url(#paper)"/>
+<rect x="12" y="12" width="1176" height="476" fill="none" stroke="#92856e" stroke-width="1"/>
+<g fill="#272622" font-family="Arial, Helvetica, 'DejaVu Sans', sans-serif">
+ <text x="32" y="40" font-weight="bold" font-style="italic" font-size="24">STINKWIND</text>
+ <text x="208" y="40" font-size="13" letter-spacing="2">SOUND RESEARCH DIVISION</text>
+ <text x="1168" y="40" text-anchor="end" font-size="14" font-weight="bold">TECHNICAL PUBLICATION / ST-FM1-001</text>
+ <path d="M32 53H1168" stroke="#272622" stroke-width="2"/>
+ <g transform="translate(30 0) skewX(-9)">
+  <text x="32" y="161" font-size="118" font-weight="900" letter-spacing="-5">STINK.FM</text>
+ </g>
+ <text x="37" y="200" font-size="28" font-weight="bold" font-style="italic">Digital Sound Development System</text>
+ <text x="37" y="236" font-size="23" font-weight="bold">FM-1 Series</text>
+ <path d="M36 250H724" stroke="#272622" stroke-width="2"/>
+ <text x="37" y="279" font-size="24" font-weight="bold">Engineering Reference &amp; Operating Instructions</text>
+ <text x="37" y="305" font-size="16">Independent M-VAVE FM-1 developer field guide</text>
+ <rect x="36" y="326" width="688" height="73" fill="none" stroke="#272622"/>
+ <path d="M255 326V399 M490 326V399" stroke="#272622"/>
+ <g font-size="13" letter-spacing="1.2">
+  <text x="50" y="345">01 / SKILL MODULES</text><text x="269" y="345">02 / REFERENCE</text><text x="504" y="345">03 / R&amp;D RECORDS</text>
+ </g>
+ <g font-size="18" font-weight="bold">
+  <text x="50" y="372">3 installable skills</text><text x="269" y="372">11 manual chapters</text><text x="504" y="372">SubQ research archive</text>
+ </g>
+ <g font-size="12"><text x="50" y="389">Foundation · Development · Safety</text><text x="269" y="389">Hardware · DSP · Composition</text><text x="504" y="389">Evidence · Trials · Corrections</text></g>
+ <rect x="752" y="70" width="416" height="76" fill="none" stroke="#272622" stroke-width="1.5"/>
+ <path d="M752 105H1168 M925 70V146" stroke="#272622"/>
+ <g font-size="13"><text x="766" y="92">PUBLICATION</text><text x="766" y="128">EDITION / DATE</text></g>
+ <text x="939" y="93" font-size="17" font-weight="bold">ST-FM1 / REV. 1.00</text>
+ <text x="939" y="129" font-size="16" font-weight="bold">DRAFT · 2026</text>
+ <rect x="752" y="158" width="416" height="125" fill="none" stroke="#272622"/>
+ <rect x="752" y="158" width="416" height="25" fill="#272622"/>
+ <text x="765" y="176" font-size="13" fill="#ece3cc" font-weight="bold">FIG. 01 / FUNCTIONAL DIAGRAM</text>
+ <g fill="none" stroke="#272622" stroke-width="1.1">
+  <rect x="766" y="200" width="79" height="43"/><rect x="870" y="200" width="98" height="43"/><rect x="993" y="200" width="87" height="43"/>
+  <path d="M845 221h25l-6-4m6 4l-6 4 M968 221h25l-6-4m6 4l-6 4 M1080 221h63l-6-4m6 4l-6 4"/>
+  <path d="M919 243v12h116v-12 M919 255v10" stroke-dasharray="3 2"/>
+ </g>
+ <g font-family="monospace" font-size="11.5" text-anchor="middle">
+  <text x="805" y="218">PANEL /</text><text x="805" y="233">MIDI</text>
+  <text x="919" y="218">MUSICAL</text><text x="919" y="233">STATE</text>
+  <text x="1036" y="218">DSP /</text><text x="1036" y="233">MIX</text><text x="1125" y="214">OUT</text>
+ </g>
+ <text x="765" y="274" font-size="10.5">CONCEPTUAL SOFTWARE FLOW — NOT A CIRCUIT SCHEMATIC</text>
+ <rect x="752" y="294" width="416" height="105" rx="2" fill="none" stroke="#272622" stroke-width="1.5"/>
+ <rect x="752" y="294" width="416" height="25" fill="#272622"/>
+ <text x="765" y="312" font-size="14" font-weight="bold" font-style="italic" fill="#ece3cc">SNIFFY FIELD NOTE / 001</text>
+ <g transform="translate(770 325) scale(4.25)" shape-rendering="crispEdges"><path fill="#24231f" d="M4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM9 0h1v1h-1zM10 0h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM11 1h1v1h-1zM1 2h1v1h-1zM12 2h1v1h-1zM0 3h1v1h-1zM13 3h1v1h-1zM0 4h1v1h-1zM13 4h1v1h-1zM0 5h1v1h-1zM14 5h1v1h-1zM0 6h1v1h-1zM14 6h1v1h-1zM0 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM13 8h1v1h-1zM1 9h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM9 10h1v1h-1zM14 10h1v1h-1zM6 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM12 12h1v1h-1zM4 13h1v1h-1zM12 13h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM12 14h1v1h-1zM7 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1z"/>
+<path fill="#f7f1e3" d="M4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM7 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM10 1h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM9 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM7 3h1v1h-1zM8 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM6 5h1v1h-1zM7 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM10 7h1v1h-1zM5 8h1v1h-1zM9 8h1v1h-1zM11 8h1v1h-1zM6 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM8 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM11 13h1v1h-1z"/>
+<path fill="#b5afa0" d="M1 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM2 7h1v1h-1zM3 7h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM10 8h1v1h-1zM5 9h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM5 11h1v1h-1zM5 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1z"/>
+<path fill="#716d61" d="M5 5h1v1h-1zM5 6h1v1h-1zM4 7h1v1h-1zM1 8h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM4 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM4 11h1v1h-1zM7 11h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1z"/>
+<path fill="#a32a23" d="M12 8h1v1h-1z"/></g>
+ <text x="854" y="343" font-size="15" font-weight="bold">READ THE MANUAL.</text>
+ <text x="854" y="363" font-size="14">Build on the host. Back up first.</text>
+ <text x="854" y="383" font-size="14" font-style="italic">Flash only with permission. — Sniffy</text>
+ <path d="M32 414H1168" stroke="#272622" stroke-width="2"/>
+ <rect x="36" y="428" width="194" height="31" fill="#a32a23"/>
+ <text x="133" y="449" text-anchor="middle" font-size="14" font-weight="bold" letter-spacing="1.3" fill="#f4ead5">EXPERIMENTAL</text>
+ <text x="245" y="440" font-size="13" font-weight="bold">AGENT SKILLS / OPEN REFERENCE LIBRARY / MIT</text>
+ <text x="245" y="456" font-size="12">Model-agnostic toolkit · No firmware or device writes included</text>
+ <g fill="#272622"><path d="M1096 430h8l-18 29h-8z M1110 430h8l-18 29h-8z M1124 430h8l-18 29h-8z M1138 430h8l-18 29h-8z M1152 430h8l-18 29h-8z"/></g>
+ <text x="600" y="478" text-anchor="middle" font-size="12" font-style="italic">Please retain this manual for future reference.</text>
 </g>
-<g font-family="monospace" font-size="12">
-<text x="553" y="129">FIG. 01 / FUNCTIONAL DIAGRAM</text>
-<text x="553" y="170">INPUT</text><text x="670" y="185" text-anchor="middle">CONTROL</text><text x="825" y="185" text-anchor="middle">DSP</text>
-<text x="869" y="170">OUT</text><text x="728" y="284" text-anchor="middle">MUSICAL STATE</text>
-<text x="553" y="318" font-size="10">CONCEPTUAL / NOT A CIRCUIT SCHEMATIC</text>
-<text x="44" y="390">STINKWIND  /  DEVELOPMENT DIVISION</text>
-<text x="918" y="390" text-anchor="end">DOCUMENT NO. ST-FM1-001</text>
-</g>
-</g></svg>
+</svg>

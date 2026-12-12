@@ -1,6 +1,7 @@
 # Changelog
 ## Unreleased — v1.0 preparation
 - Introduced vintage technical-publication presentation, chapter index, historical research extracts, credits, validation and showcase records.
+- Refined the GitHub masthead and manual navigation; introduced Sniffy’s printed pixel-skull field notes.
 - Added reference-audio-informed development workflow and corrected the pinned BSP audio sample contract.
 - Corrected radio coexistence, profiling API, clock, storage/recovery and portable-reference claims after source audit; added copied-install link regression coverage.
 - No new release, firmware distribution or compatibility certification.

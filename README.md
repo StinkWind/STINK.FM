@@ -1,22 +1,28 @@
 # STINK.FM
 
-![STINK.FM — Engineering reference & operating instructions](manual/cover.svg)
+![STINK.FM — Digital Sound Development System, FM-1 Series. Engineering reference and operating instructions; three installable skills, eleven manual chapters, SubQ research archive. Experimental draft, 2026.](manual/cover.svg)
 
 **Digital Sound Development System · FM-1 Series**
 
-Technical publication ST-FM1 / Draft revision 1.00
+`ST-FM1-001` · `REV. 1.00 / DRAFT` · `2026` · [MIT](LICENSE)
 
 *The art and engineering of FM-1 firmware.*
 
-Independent, model-agnostic agent skills and an engineering reference library for the M-VAVE FM-1. Not a synthesizer firmware, flasher, vendor service manual or affiliated product.
+An independent, model-agnostic agent skill set and engineering field guide for the M-VAVE FM-1. Built for developers, electronic musicians and the agents working beside them. Not a firmware, flasher or official service manual.
 
-## 00 — Before operating this unit
+[Quick start](#quick-start) · [Manual index](#manual-index) · [Research archive](research/README.md) · [Demonstration](showcase/README.md) · [Validation records](validation/README.md)
+
+---
+
+## 00 / Before operating this unit · ご使用の前に
 
 The FM-1 is a remarkable little machine. This publication exists so that developers and their agents can spend less time rediscovering its architecture and more time inventing instruments.
 
 **Do not erase, flash, reset into download mode, replace a bootloader or attempt recovery without specific owner authorization.** Consult the [device safety reference](skills/stink-fm-foundation/references/DEVICE-SAFETY.md) and the exact upstream tool documentation. A diagram is not permission to write.
 
-## 01 — Quick installation
+## Quick start
+
+**Installation / インストール**
 
 See [installation instructions](INSTALL.md) for requirements, supported harnesses, copy mode and collision checks. From a local clone:
 
@@ -33,7 +39,17 @@ python3 tools/install.py
 
 Start a fresh agent session. Load the foundation first and merge the [project protocol](AGENTS.md) into your existing instructions. Native discovery is not a guarantee of compliance.
 
-## 02 — Engineering reference
+> **SNIFFY FIELD NOTE / 001**
+>
+> Read the manual. Build on the host. Back up first. Flash only with permission.
+>
+> — Sniffy, field-guide mascot
+
+---
+
+## Manual index
+
+**Engineering reference / 技術資料**
 
 | Chapter | Subject |
 |---|---|
@@ -51,18 +67,40 @@ Start a fresh agent session. Load the foundation first and merge the [project pr
 
 The chapters point to the same canonical references used by the skills. No duplicated manual needs synchronising.
 
-## 03 — Demonstration recordings
+## Research & development
+
+**OPERATION OFFWORLD / 研究開発記録**
+
+SubQ’s seven-phase investigation underpins the toolkit: the machine, the ecosystem, unexplored potential, engineering limits, and a private concept-development archive. The public records preserve the research snapshot, its corrections, and the evidence boundaries.
+
+| Record | Contents |
+|---|---|
+| [R&D archive](research/README.md) | Research provenance and phase index |
+| [Ecosystem survey](research/ecosystem-survey.md) | Historical firmware profiles and comparative analysis |
+| [Opportunities and limits](research/research-findings.md) | Design hypotheses, engineering constraints and errata |
+| [Living evidence ledger](skills/stink-fm-foundation/references/KNOWLEDGE.md) | Source-backed corrections and contribution template |
+| [Field trials](validation/README.md) | Advisory acceptance results and first instrument evidence |
+
+---
+
+## Demonstration 01
+
+**MOMENTS LOST — THE LAST RAIN / 試聴**
 
 [MOMENTS LOST — THE LAST RAIN](showcase/README.md) is the first physical artistic demonstration of the workflow. An autonomous cinematic composition synthesized live on the physical instrument; the separate demonstration MP3 is a host-simulator render. This toolkit does not include its firmware or the reference soundtrack.
 
-## 04 — Publication status
+## Publication status
 
 **Experimental v0.2.0 baseline; v1.0 documentation draft.** See [validation records](validation/README.md), [test bench](TESTING.md) and [change history](CHANGELOG.md). One successful instrument is not certification of every skill, model or hardware revision. The full acceptance matrix and independent release review remain open.
 
-## 05 — Acknowledgements
+## Acknowledgements
 
 [CREDITS](CREDITS.md) · [upstream source map](skills/stink-fm-foundation/references/SOURCES.md) · [contributing](CONTRIBUTING.md) · [MIT licence](LICENSE)
 
-STINKWIND / 2026. Please retain this manual for future reference.
+---
+
+**STINKWIND / SOUND RESEARCH DIVISION / 2026**
+
+Technical publication ST-FM1-001. Please retain this manual for future reference.
 
 *Your agent has read the fucking manual.*
