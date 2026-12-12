@@ -10,6 +10,8 @@
 
 An independent, model-agnostic agent skill set and engineering field guide for the M-VAVE FM-1. Built for developers, electronic musicians and the agents working beside them. Not a firmware, flasher or official service manual.
 
+**[Download the full technical field guide (PDF · 55 pages)](manual/STINK.FM-Field-Guide.pdf)**
+
 [Quick start](#quick-start) · [Manual index](#manual-index) · [Research archive](research/README.md) · [Demonstration](showcase/README.md) · [Validation records](validation/README.md)
 
 ---
