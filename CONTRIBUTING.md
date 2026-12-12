@@ -1,0 +1,6 @@
+# Contributing
+Correctness beats cleverness. Submit the smallest useful patch with a source revision, reproducible evidence, limitations and test results. Use the evidence template in the foundation skill. Distinguish confirmed source facts, measured behaviour and hypotheses. Preserve existing creative decisions and document failed approaches. Run the repository tests before proposing changes.
+
+Do not submit factory dumps, MACs, serials, unit identifiers, credentials, private local paths, firmware blobs, proprietary SDK files, samples or unrelated creative project material. Do not add auto-flashing scripts. Credit upstream maintainers and retain licence notices where applicable. Original documentation and tools here use the repository licence; third-party material keeps its own terms. See [TESTING.md](TESTING.md) for acceptance expectations.
+
+For additional owner-specific privacy checks, put one literal exclusion per line in the ignored `private/exclusions.txt` file. The checker reads it locally and never prints matching terms. Do not add this directory to Git or release archives. Generic checks run without this file. Use UTC for release commits (for example, `TZ=UTC git commit`) and inspect author metadata before publication. Build distributable archives from reviewed tracked files only, not a live working directory.

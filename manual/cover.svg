@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">STINK.FM engineering reference</title>
+<desc id="desc">Ivory technical manual cover with black typography, abstract signal-flow diagram and publication identification.</desc>
+<rect width="960" height="430" fill="#e9e6db"/>
+<g fill="#292b2a" font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="56" font-size="40" font-weight="700" letter-spacing="-1">STINK.FM</text>
+<text x="918" y="35" font-size="13" text-anchor="end" letter-spacing="2">TECHNICAL PUBLICATION</text>
+<text x="918" y="54" font-size="12" text-anchor="end">ST-FM1 / DRAFT REV. 1.00</text>
+<path d="M42 74H918" stroke="#292b2a" stroke-width="2"/>
+<text x="42" y="128" font-size="37" font-weight="700">Digital Sound</text>
+<text x="42" y="168" font-size="37" font-weight="700">Development System</text>
+<text x="44" y="203" font-size="18" letter-spacing="3">FM-1 SERIES</text>
+<text x="44" y="277" font-size="21">Engineering Reference</text>
+<text x="44" y="303" font-size="21">&amp; Operating Instructions</text>
+<text x="44" y="333" font-size="12">Independent developer edition · 2026</text>
+<g stroke="#292b2a" stroke-width="1.2" fill="none">
+<rect x="540" y="110" width="378" height="220"/>
+<path d="M540 139H918 M560 181H630 M710 181H790 M860 181H899 M630 181l-6 -4m6 4l-6 4 M790 181l-6 -4m6 4l-6 4 M899 181l-6 -4m6 4l-6 4"/>
+<rect x="630" y="156" width="80" height="50"/>
+<rect x="790" y="156" width="70" height="50"/>
+<path d="M670 206V238H825V206 M670 238V262 M825 238V262"/>
+<rect x="631" y="262" width="194" height="35"/>
+<path d="M42 363H918"/>
+</g>
+<g font-family="monospace" font-size="12">
+<text x="553" y="129">FIG. 01 / FUNCTIONAL DIAGRAM</text>
+<text x="553" y="170">INPUT</text><text x="670" y="185" text-anchor="middle">CONTROL</text><text x="825" y="185" text-anchor="middle">DSP</text>
+<text x="869" y="170">OUT</text><text x="728" y="284" text-anchor="middle">MUSICAL STATE</text>
+<text x="553" y="318" font-size="10">CONCEPTUAL / NOT A CIRCUIT SCHEMATIC</text>
+<text x="44" y="390">STINKWIND  /  DEVELOPMENT DIVISION</text>
+<text x="918" y="390" text-anchor="end">DOCUMENT NO. ST-FM1-001</text>
+</g>
+</g></svg>

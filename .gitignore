@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+*.bin
+*.fwsc
+*.dump
+*.rom
+*.img
+*.log
+private/
