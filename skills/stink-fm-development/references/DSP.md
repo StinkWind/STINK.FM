@@ -86,9 +86,9 @@ Choose the smallest engine that produces the musical behaviour you need. The FM-
 ## Profiling and load
 
 - `plat_cpu_pct()`: audio load as a percentage of the render budget.
-- `plat_cpu_peak_pct()`: the peak.
-- `plat_xruns()`: missed halves since boot.
-- `plat_cycles*`, `plat_stalls*`, `plat_ticks24()`: short-span timing.
+- Track peak load in application-owned bounded state, sampling in the appropriate context; do not assume a public peak API.
+- `plat_xruns()`: device missed halves since boot; the inspected host implementation returns zero.
+- `plat_ticks24()`: elapsed timing using unsigned subtraction of two reads at 24 ticks/µs (wrap-safe for intervals shorter than one wrap). Check the exact platform header.
 - Test at maximum voices, maximum effects, maximum UI activity and worst-case MIDI. Average load is not peak load.
 
 ## A minimal, testable audio proof

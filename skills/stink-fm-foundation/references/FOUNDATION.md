@@ -9,7 +9,7 @@ pointers, [KNOWLEDGE.md](KNOWLEDGE.md) for the evidence ledger, [ENGINEERING.md]
 | Item | Baseline | Evidence / qualification |
 |---|---|---|
 | SoC | JieLi AC791N / WL82, pi32v2 32-bit, dual core | BSP chip headers, packaging and ROM identity |
-| Clock | 360 MHz stock bootloader, 320 MHz community m-bootloader | `fm1_clock.h`; update-loader speed differs; verify current config |
+| Clock | 360 MHz stock; historical m-bootloader 1.2 boot clock 320 MHz | Pinned `fm1_clock.h`: application startup can restore 360 MHz; verify actual runtime |
 | Static RAM | 96 KiB, 128 KiB with WiFi | `fm1b_config.h`; actual linker limits |
 | Buffer pool | 336 KiB, 304 KiB with WiFi | Includes platform allocations |
 | NOR flash | 1 MiB XIP; older `0x856014`, newer `0xB36014` | Recovery README; check the actual unit |
@@ -19,7 +19,7 @@ pointers, [KNOWLEDGE.md](KNOWLEDGE.md) for the evidence ledger, [ENGINEERING.md]
 | Audio | External I2S codec, stereo, typically 44.1 kHz / 256 frames | Audio/config headers; exact codec unknown |
 | USB | MIDI and audio device, optional CDC and experimental MIDI host; app disk mode | Platform docs; host OUT not established |
 | MIDI | TRS input only; USB/BLE bidirectional when configured | Platform UART/docs |
-| Radio | BLE MIDI, optional central/A2DP with own stack; WiFi alternative | RAM/config limits: do not assume both |
+| Radio | BLE MIDI, optional central/A2DP; WiFi | JieLi binary stacks are mutually exclusive; pinned own stacks document coexistence |
 | ADC/RNG | Master, battery, optional touch rows; hardware RNG | BSP ADC/BLE headers |
 | Time | 24 MHz crystal, timer counters; P33 RTC domain | No verified battery-backed time-of-day API |
 

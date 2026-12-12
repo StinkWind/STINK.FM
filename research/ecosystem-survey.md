@@ -1,6 +1,6 @@
 # R&D record 02 / Historical ecosystem survey
 
-Extracted from SubQ's 12 December 2026 research report, Phase 02. Private prototype material and identifying local references omitted. The version-specific descriptions below preserve the research snapshot; advertised features, subjective strengths, resource estimates and source inspection are not equivalent to independent tests. Consult the [corrected ecosystem map](../skills/stink-fm-foundation/references/ECOSYSTEM.md) and [source map](../skills/stink-fm-foundation/references/SOURCES.md) before making implementation or licence decisions. No attribution or novelty claim here is a universal guarantee.
+Extracted from SubQ's 12 December 2026 research report, Phase 02. Private prototype material and identifying local references omitted. The version-specific descriptions below preserve the research snapshot; later evidence supersedes historical claims (notably radio coexistence and runtime clock). See the corrected technical references; advertised features, subjective strengths, resource estimates and source inspection are not equivalent to independent tests. Consult the [corrected ecosystem map](../skills/stink-fm-foundation/references/ECOSYSTEM.md) and [source map](../skills/stink-fm-foundation/references/SOURCES.md) before making implementation or licence decisions. No attribution or novelty claim here is a universal guarantee.
 
 # PHASE 02 — REVERSE ENGINEER THE EXISTING ECOSYSTEM
 
@@ -132,7 +132,7 @@ The practical consequence: a new instrument should be built on the Felucca line 
 - *Reuse:* the visual language for tape and meters.
 
 **REEL-1 5.0** (Ruben Bass)
-- *Architecture:* not established locally; the package and a changelog link only. The name suggests a tape/reel looper. **UNKNOWN** until its upstream manual is read.
+- *Architecture:* not established locally; the package and a changelog link only. Features and implementation **UNKNOWN** until its upstream manual is read.
 
 **DARK-1 1.0.7** (Sparky)
 - *Architecture:* not established locally; release note only says it works on both flash chips. **UNKNOWN**.
@@ -141,7 +141,7 @@ The practical consequence: a new instrument should be built on the Felucca line 
 - *Architecture:* not established locally; a verified package and a guide link. **UNKNOWN**.
 
 **MIN-1 0.2.2**
-- *Architecture:* not established locally; package only. The name and the collection's curation suggest a minimal firmware. **UNKNOWN**.
+- *Architecture:* not established locally; package only. Features and implementation **UNKNOWN**.
 
 **InfeKt-FM1 1.26.0-beta** (J0kerpack)
 - *Architecture:* not established locally; a BETA multi-BLE package plus an installer ZIP. **UNKNOWN**; the local note warns not to flash the bundled optional bootloader blindly.
@@ -151,7 +151,7 @@ The practical consequence: a new instrument should be built on the Felucca line 
 | Package | Confirmed locally | Unknown |
 |---|---|---|
 | MIN-1 0.2.2 | `.fwsc`, SHA256SUMS | features, source, resources |
-| DARK-1 1.0.7 | works on both flash IDs; backup made | features, source |
+| DARK-1 1.0.7 | release note advertises both flash IDs; not independently verified here | features, source |
 | SLOOP 2.8.5 | official release, hash verified | features, source |
 | InfeKt 1.26.0-beta | installer ZIP integrity, multi-BLE name | features, source, bootloader contents |
 | REEL-1 5.0 | official release | features, source |

@@ -15,8 +15,7 @@ reviewed fm1-base/HADAL material; always inspect the selected project's `BUILDIN
 | `mido` + `python-rtmidi` | Only for installing over USB from the command line |
 | Pillow | Font generation on some projects |
 
-Environment overrides seen in the reviewed docs: `JIELI_TOOLCHAIN`, `AC79_SDK`, `PYTHON`, `EN_JOBS` (parallel
-compiles). Set them rather than editing build scripts.
+The pinned build tool supports `JIELI_TOOLCHAIN`, `AC79_SDK` and `--sdk`. Check wrappers for additional environment overrides; do not assume a generic parallel-job variable.
 
 ## Commands (fm1-base family)
 
@@ -39,7 +38,7 @@ The build configuration. Common keys (check the selected revision for the full s
 
 ```toml
 name = "MYAPP"              # APP_NAME comes from app.h; this names build files
-id_prefix = "FM-1_11"        # package identity; a release appends XXYYZZ
+id_prefix = "FM-1_11"        # example only: choose a non-conflicting prefix
 usb_manufacturer = "..."
 usb_product = "..."
 ble = true                  # Bluetooth MIDI
@@ -68,6 +67,8 @@ Other options seen in fm1-base docs: `wifi`, `ble_stack = "own"`, `ble_pairing`,
 | Host | `build/host/NAME_host` (+ script drivers) |
 | Web | `build/emu/` (HTML/WASM) |
 | rfm1 | `build/rfm1/ID-VERSION.rfm1` |
+
+Release builds may require author/credits and other metadata; inspect the pinned build tool’s requirements. Do not use an existing instrument identity for a new public release.
 
 A `.fwsc` is a package: boot head, app image, update loader, descriptors. The app slot is `0x8DFBC` bytes in the
 reviewed packager. Do not hand-edit a package; rebuild it.

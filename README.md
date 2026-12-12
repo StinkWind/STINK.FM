@@ -53,7 +53,7 @@ The chapters point to the same canonical references used by the skills. No dupli
 
 ## 03 — Demonstration recordings
 
-[MOMENTS LOST — THE LAST RAIN](showcase/README.md) is the first physical artistic demonstration of the workflow. An autonomous cinematic composition, rendered locally on the instrument. This toolkit does not include its firmware or the reference soundtrack.
+[MOMENTS LOST — THE LAST RAIN](showcase/README.md) is the first physical artistic demonstration of the workflow. An autonomous cinematic composition synthesized live on the physical instrument; the separate demonstration MP3 is a host-simulator render. This toolkit does not include its firmware or the reference soundtrack.
 
 ## 04 — Publication status
 

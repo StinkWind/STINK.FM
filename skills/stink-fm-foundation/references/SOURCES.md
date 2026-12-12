@@ -49,6 +49,10 @@ move. Do not treat every release as tested. Cite the exact upstream commit/path 
 | [sea-codec](https://github.com/Daninet/sea-codec) | Sample compression used by several firmwares (MIT) |
 | [Felucca-Engines](https://github.com/hugelton/Felucca-Engines) | Synthesis engines used by Felucca (MIT) |
 
+## Reviewed native demonstration pins
+
+The saved demonstration handoff records [AMB-1 b552bd0](https://github.com/charlesvestal/fm1-amb/tree/b552bd0b62843894b737e43c90c63b323fb409ca), [fm1-base 97bb325](https://github.com/charlesvestal/fm1-base/tree/97bb325e54d1f5a2187228956a350a2416f1c9f7), and [felucca-bsp 7a9d4da](https://github.com/hugelton/felucca-bsp/tree/7a9d4da25e966b7635b6282f6da87025a4568e7e). Key references: [platform API](https://github.com/charlesvestal/fm1-base/blob/97bb325e54d1f5a2187228956a350a2416f1c9f7/include/plat.h), [build tool](https://github.com/charlesvestal/fm1-base/blob/97bb325e54d1f5a2187228956a350a2416f1c9f7/tools/build.py), [licensing](https://github.com/charlesvestal/fm1-base/blob/97bb325e54d1f5a2187228956a350a2416f1c9f7/LICENSING.md), [audio contract](https://github.com/hugelton/felucca-bsp/blob/7a9d4da25e966b7635b6282f6da87025a4568e7e/boards/fm1/fm1_audio.h), [clock](https://github.com/hugelton/felucca-bsp/blob/7a9d4da25e966b7635b6282f6da87025a4568e7e/chip/fm1_clock.h), and [CPU1](https://github.com/hugelton/felucca-bsp/blob/7a9d4da25e966b7635b6282f6da87025a4568e7e/chip/fm1_cpu1.h). These are recorded source pins, not a claim that every upstream link or current revision has been independently checked.
+
 ## Required reading for a specific task
 
 Read the project's `README`, `BUILDING.md`, `LICENSING.md`, `CREDITS.md`, and the selected platform's

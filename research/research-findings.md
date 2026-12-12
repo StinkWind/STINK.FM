@@ -29,7 +29,7 @@ The research found no verified battery-backed time-of-day API. USB host OUT, act
 | Second-core variance | Default to one core; explicitly configure and verify fallback |
 | 240×240 SPI display | Test partial redraws and UI load; exploit LEDs where appropriate |
 | Flash endurance and XIP stalls | Bounded, tested persistence; no audio-ISR writes |
-| Radio memory constraints | Choose Bluetooth or WiFi configuration after checking selected sources |
+| Radio memory constraints | JieLi binary stacks exclude coexistence; pinned own stacks document both. Check actual configuration and budget. |
 | TRS MIDI input | Do not claim physical TRS output; verify USB/BLE alternatives |
 
 Illustrative historical HADAL build: image 299,532 B; static 55,096 B; pool 327,832 B. This is compile evidence, not runtime CPU or universal capacity.

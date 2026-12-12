@@ -13,7 +13,7 @@ The FM-1 can be a MIDI device, a USB audio device, a MIDI host, a disk, a Blueto
 ## USB audio (UAC)
 
 - Input (the FM-1 recorded by a computer) is on unless disabled; output (a computer playing through the FM-1) needs the input too.
-- The recording tap is taken **before** the computer's audio is mixed in, so a recording never contains the computer's playback.
+- The default recording tap precedes computer-playback mixing. With APP_USB_ROUTE enabled, the app can instead process computer playback and include that processed signal in its recorded render. Verify the chosen capture hook.
 - Multi-channel output is possible: a firmware can expose several stereo pairs (for example one per track) for a DAW.
 - 44.1 kHz is the natural rate. 48 kHz needs the resampler filter, which is not in the reviewed fm1-base yet.
 - `plat_usb_audio_full(1)`: the USB audio input at full level, MASTER only for the speaker/headphones. `plat_usb_play_gain(q12)` sets the computer audio's level.
@@ -39,14 +39,16 @@ With `msc = true`, an app can show the computer a USB drive made of the app's ow
 
 ## WiFi
 
-- Alternative to Bluetooth (`wifi = true`, not with BLE): a station on JieLi's WiFi libraries and lwIP. Off until the app turns it on; it joins the networks it kept (six, most recent first).
+- JieLi binary stacks: WiFi (`wifi = true`) or BLE, not both. The WiFi station uses lwIP. Check the selected revision for network storage and connection behavior.
 - Socket code runs in a task of its own (`plat_net_task`, 8 KiB stack). Never do a socket call in the main loop or the render.
-- WiFi needs the RAM that Bluetooth would use; use a smaller canvas in a WiFi build (`APP_CANVAS_PX` strips).
+- WiFi affects memory budgets; check the linker map and use smaller canvas strips if needed.
+- The pinned own stacks document concurrent Bluetooth and WiFi: `ble = true`, `ble_stack = "own"`, `wifi = true`, `wifi_stack = "own"`. Own WiFi uses bounded main-loop steps and UDP, not lwIP/TCP/DNS. This is source-supported, not hardware-validated here.
+- Optional Ableton Link is GPL-3.0-only. See the [pinned platform README](https://github.com/charlesvestal/fm1-base/blob/97bb325e54d1f5a2187228956a350a2416f1c9f7/README.md) and [licensing notes](https://github.com/charlesvestal/fm1-base/blob/97bb325e54d1f5a2187228956a350a2416f1c9f7/LICENSING.md); GPL combinations with JieLi binary libraries require applicable additional permissions.
 
 ## Pitfalls
 
 - Assuming USB host and a computer can coexist: they cannot.
-- Assuming Bluetooth and WiFi can coexist: they do not fit.
+- Assuming any radio stack combination can coexist: the pinned own stacks support both; the JieLi binary stacks do not.
 - Sending a note-on without reserved room for its note-off.
 - Blocking the main loop while waiting for a BLE pairing code or a USB device.
 - Leaving the radio on when the instrument does not need it: it costs RAM, power and boot time.

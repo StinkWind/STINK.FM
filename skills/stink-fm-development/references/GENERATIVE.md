@@ -1,6 +1,6 @@
 # Generative and autonomous instrument design
 
-The FM-1 is an unusually good generative platform because symbolic musical decisions cost almost nothing next to rendering a voice. A rich agent model, a harmonic memory and a scheduler fit in a few KB of state; the audio budget is the real constraint. This guide is about musical structure above the DSP.
+The FM-1 is a promising generative platform: bounded control-rate musical decisions can be less expensive than audio-rate synthesis. Compact state and schedulers may fit in a few KB, but this is a design hypothesis until measured for the specific instrument. This guide is about musical structure above the DSP.
 
 ## Design patterns
 
@@ -20,7 +20,7 @@ Store phrases as compact fingerprints (contour, intervals, rhythm, register). Re
 One part proposes; another answers with a related but not identical phrase. A small table of who answered whom, and how it went, turns a delay effect into a relationship.
 
 ### 6. Evolutionary selection
-Generate candidate phrases, score them cheaply (novelty, consonance, contour, recurrence), breed the best. Symbolic scoring is cheap; rendering candidates is not, so evaluate on paper first and audition only the winners.
+Generate candidate phrases, score them cheaply (novelty, consonance, contour, recurrence), breed the best. Bound symbolic scoring and measure its cost; evaluate candidates before rendering and audition the winners.
 
 ### 7. Negative space
 Track what has been said recently (density, similarity, register) and choose silence or a single event when the piece is full. Restraint is a compositional rule, not an absence of rules.
@@ -31,7 +31,7 @@ Short delay lines with filters and saturation breed rhythms from injected sounds
 ## A reusable architecture
 
 ```
-control tick (50 Hz or a musical subdivision)
+main-loop control scheduler (e.g. 50 Hz or musical subdivision; not app_tick ISR)
   -> musical state machine / agents
   -> event queue (timestamped, bounded, lock-free)
   -> voice allocator (priority, age, fade-steal)
@@ -56,7 +56,7 @@ Rules that keep it alive:
 - Encode events in a few bytes (time delta, pitch, velocity, duration, voice, flags).
 - Keep the journal in RAM; persist summaries or checkpoints through the store, not every event.
 - Separate identity (what the instrument remembers) from settings (what the user chose) from projects (what they saved).
-- A power cut must lose at most the last few events, never the whole memory.
+- Design a bounded loss window and validate it. Reboot and API failure tests alone do not establish power-cut durability.
 
 ## Evaluating generative music
 

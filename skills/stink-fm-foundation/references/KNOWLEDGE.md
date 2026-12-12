@@ -9,7 +9,7 @@ Evidence classes: CONFIRMED (direct source or verified artifact for a specified 
 - Raw audio duration and journal examples corrected in ENGINEERING.md. Storage during audio is not safe merely because it runs outside the ISR.
 - CPU1 fallback defaults off in the inspected header. CPU load for new concepts is unmeasured; no guaranteed voice count. RTC domain is not a verified clock; USB host OUT and exact codec uncertain.
 - Historical HADAL compact build: app image 299,532 bytes, static 55,096 / 98,304 bytes, pool 327,832 / 344,064 bytes, recorded in a local build log. Illustrative only; not independently reproduced, not an upstream release guarantee or runtime measurement.
-- No public hardware data, binaries, live device operations or current runtime tests are included in this initial release.
+- No device-identifying data, firmware binaries or raw backups are included. Later validation entries summarize limited lab evidence.
 
 ## Contribution template
 Date / agent / project / milestone:
@@ -32,5 +32,5 @@ For local experiments maintain a private log; submit only sanitized, relevant fi
 
 ## Entry 2026-12-12 — native audio contract and artistic demonstration
 - **CONFIRMED (pinned source):** [felucca-bsp audio header at 7a9d4da](https://github.com/hugelton/felucca-bsp/blob/7a9d4da25e966b7635b6282f6da87025a4568e7e/boards/fm1/fm1_audio.h) documents signed Q23 in the low 24 bits of int32, not left-shifted. Nominal API rate 44,100 Hz; documented stock physical ratio 24,000,000/544. Actual device rate was not measured.
-- Native link failure after a successful host build exposed unavailable libc calls. Replaced them using existing supported primitives; native and host gates then passed. See [validation record](../../../validation/README.md). No universal hardware certification.
+- Native link failure after a successful host build exposed unavailable libc calls. Replaced them using existing supported primitives; native and host gates then passed. The private instrument passed host/native checks and one authorized physical audition; the repository validation record contains the detailed summary if available. No universal hardware certification.
 - The first private instrument was safely installed and received enthusiastic owner listening approval; no independent controlled comparison establishes the causal contribution of audio input or general model capability.

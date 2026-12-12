@@ -14,7 +14,7 @@ exact revision.
    `fm1-base` (MPL-2.0). This is the default for a new standalone instrument: it is a clean platform with a host
    simulator, browser emulator, packaging and install tools.
 
-An app may be any licence on top of fm1-base (MPL-2.0 applies file by file). Felucca forks stay GPL-family.
+fm1-base normally permits independent app licences under its file-level MPL-2.0 terms. Optional Ableton Link is GPL-3.0-only, and GPL combinations with JieLi binary libraries require applicable additional permissions. Felucca-derived GPL files retain their obligations. See the pinned licensing notes in SOURCES.md.
 Do not mix incompatible licences or proprietary samples into one build.
 
 ## Instruments and what they demonstrate
@@ -39,10 +39,10 @@ Names in the reviewed collection. "Reuse" means an idea or approach worth studyi
 | OFFWORLD (upstream) | 1980s film drone synth with a night-city film, freezable reverb, rain/thunder, MEMORY | Film renderer, cue transitions (unrelated to this mission's name) |
 | MARIOTRONICS | ENO/FRIPP/RILEY/STOCKHAUSEN engines, samples, matrix modulation, Wi-Fi note source, external USB audio in, crash report | External audio, matrix, crash reporting |
 | VISCERA-TAPE | Tape-machine visual language, VU meters, mixer faders | Visual design |
-| REEL-1 | Tape/reel-oriented instrument (details not verified locally) | Check upstream |
+| REEL-1 | Architecture unknown; package and changelog pointer only | Check upstream |
 | DARK-1 | Works on both flash variants (details not verified locally) | Check upstream |
 | SLOOP | Verified release (details not verified locally) | Check upstream |
-| MIN-1 | Minimal package (details not verified locally) | Check upstream |
+| MIN-1 | Architecture unknown; package only | Check upstream |
 | InfeKt | Multi-BLE beta (details not verified locally) | Check upstream |
 
 The collection is rich in packages and notes, thinner in source. Complete source bodies available locally in the

@@ -39,16 +39,16 @@ A verified hash proves integrity, not recoverability. A historical backup does n
 ## 4. Restore routes
 
 - **App-only restore** (`0x4000–0x92FFF`): for a working boot head. Stock V15 is the safe package; a V16 package runs past that range and is refused by the legacy route. Never write a `.fwsc` itself: extract the firmware region first with the tool.
-- **Full restore**: rewrites every differing 4 KiB sector, **boot head included**, with its own checks. Only for a damaged/replaced boot head or a deliberate full-image restore. It requires valid JieLi headers and the stock head (or an explicit override). It preserves unit-specific Bluetooth data and `key_mac` unless asked otherwise.
+- **Full restore**: from a package, rewrites differing sectors within that package’s image span, **boot head included** (V15 ends at 0x92FFF; V16 at 0xA8FFF). From a full backup it covers the full flash, except the unit-data regions preserved by default. Valid JieLi headers are mandatory; the stock-head whitelist is an additional gate, not an invitation to override. Use only for separately authorized recovery with a verified same-unit backup, exact region plan and compatible tool.
 - **Settings repair**: puts stock settings sectors back to factory state from a factory dump. It deletes songs/sounds/settings in those areas; the backup keeps them.
 - **M-Flasher**: the normal firmware installer for a running unit. Read its safety documentation (`docs/safety.md` upstream).
 - **Transporter**: a hardware bridge (Seeed XIAO RP2040) when USB never enumerates. It cannot write the boot head.
 
 ## 5. After a write
 
-- Read back and compare; the tool should verify every byte.
-- If verification fails: **do not power off**. Re-run the same restore with a better cable/port.
-- Unplug, switch off, wait ~5 s, switch on.
+- Verify the intended write with the selected tool’s documented readback/CRC checks and record exactly what was verified.
+- If verification fails, stop and preserve power/state according to the tool’s instructions. The reviewed unbricker specifically advises keeping power on; do not generalize that procedure to every tool. Reconfirm live identity, backup and intended recovery, and obtain separate approval before retrying.
+- Only after successful verification, follow that tool’s documented restart procedure.
 - Test boot, sound, keys, USB MIDI, settings. Record results (no unit identifiers).
 
 ## 6. Never

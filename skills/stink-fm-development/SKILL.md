@@ -11,6 +11,8 @@ Prototype the smallest audible behaviour on the host, use deterministic seeds, b
 
 Use upstream-documented build and test commands for the selected revision. Distinguish simulation, native compile, hardware runtime and subjective listening. Save evidence and checksums, record skipped tests and limits; no physical install or disruptive USB action without separate approval.
 
+For memory/pool or CPU issues, read DSP.md, TESTING.md and foundation ENGINEERING.md; inspect the actual map and measure before/after. For packaging, read TOOLCHAIN.md and TESTING.md plus device safety even if no installation is planned.
+
 For a musical reference or an artistic brief, read AUDIO-INFORMED.md and GENERATIVE.md; verify actual audio access, preserve originality and obtain separate human listening acceptance.
 
 ## References (read what the task needs)

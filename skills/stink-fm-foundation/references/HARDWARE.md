@@ -11,7 +11,7 @@ Evidence classes: CONFIRMED, STRONGLY SUPPORTED, INFERRED, HYPOTHETICAL, UNKNOWN
 | SoC | JieLi **AC791N** / WL82 family | Package header `AC791N`; ROM boot identity `WL82 UBOOT1.00` (CONFIRMED) |
 | CPU | 32-bit JieLi **pi32v2**, clang 4.0.1 toolchain, `r3` target | Toolchain docs; `fm1_open` README (CONFIRMED) |
 | Cores | **2** (CPU0 + CPU1 worker) | `chip/fm1_cpu1.h` (CONFIRMED) |
-| Clock | **360 MHz** under the stock bootloader; 320 MHz under m-bootloader; the SDK documents 320 MHz as its maximum | `chip/fm1_clock.h` measured 51.43 vs 45.71 instructions/µs; `docs/EXPERIMENTAL.md` (CONFIRMED) |
+| Clock | **360 MHz** stock; 320 MHz measured at boot under historical m-bootloader 1.2. Pinned application startup attempts to restore the stock clock | `chip/fm1_clock.h` measured 51.43 vs 45.71 instructions/µs; `docs/EXPERIMENTAL.md` (CONFIRMED) |
 | Static RAM | **96 KiB** (128 KiB with WiFi) for `.data` + `.bss` | `include/fm1b_config.h`, fm1-base README (CONFIRMED) |
 | Buffer pool | **336 KiB** (304 KiB with WiFi) | Same (CONFIRMED) |
 | External RAM | None | fm1-base README (CONFIRMED) |
@@ -24,7 +24,7 @@ The flasher's "CPU at 96 MHz" is update-mode metadata, not the application clock
 | Item | Value | Evidence |
 |---|---|---|
 | Type | 1 MiB SPI NOR, execute-in-place (XIP) | Recovery README (CONFIRMED) |
-| Older units | JEDEC ID `0x856014`; commonly a Puya P25Q80 | Your unit's verified backup; HADAL README names P25Q80 (CONFIRMED ID, part name STRONGLY SUPPORTED) |
+| Older units | JEDEC ID `0x856014`; commonly a Puya P25Q80 | A historical verified lab backup; HADAL README names P25Q80 (CONFIRMED ID, part name STRONGLY SUPPORTED) |
 | Newer units | JEDEC ID `0xB36014`; UC25HQ80 | HADAL/NACHTFAHRT notes (STRONGLY SUPPORTED) |
 | Chip key | `0x980F` | Recovery tooling (CONFIRMED) |
 | App slot | `0x8DFBC` bytes (581,564 B) reported by the packager | `bsp/tools/fm1pkg.py` (CONFIRMED) |
@@ -54,7 +54,7 @@ infer spare capacity from a region's name.
 | Format | Pinned BSP: signed Q23 in low 24 bits of sign-extended int32 words (L, R); verify exact revision |
 | Rate | Typically **44.1 kHz**; the app chooses the block size (default 256 frames = 5.805 ms) |
 | Transfer | Double-buffered DMA; the app fills one half in the ALNK0 interrupt while the other plays |
-| Input | USB audio (UAC) in; optional computer audio mixed in (UAC out) |
+| Input | USB audio capture to computer (UAC IN); optional playback from computer (UAC OUT) |
 | Codec part, amp, headphone detect | **UNKNOWN** in the reviewed material |
 
 ## USB, MIDI and radio
@@ -65,7 +65,7 @@ infer spare capacity from a region's name.
 | ROM boot USB | VID `4C4A`, PID `8057`, disk `WL82 UBOOT1.00` |
 | MIDI | USB and BLE in/out; TRS jack is **input only** (PH8 → UART1, 31 250 baud) |
 | Bluetooth | JieLi's binary stack or fm1-base's own stack; BLE MIDI peripheral, optional central, optional A2DP audio out |
-| WiFi | Alternative to Bluetooth on JieLi's stack + lwIP; the two do not fit together |
+| WiFi | JieLi binary stacks + lwIP: Bluetooth or WiFi. Pinned fm1-base own stacks document both together; verify configuration and runtime |
 
 ## Sensing, time and power
 

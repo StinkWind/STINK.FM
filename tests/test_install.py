@@ -1,4 +1,5 @@
 import sys
+import re
 import shutil
 import tempfile
 import unittest
@@ -30,6 +31,16 @@ class InstallerTests(unittest.TestCase):
             self.assertEqual((self.dest / name / "SKILL.md").read_bytes(),
                              (ROOT / "skills" / name / "SKILL.md").read_bytes())
         self.assertTrue((self.dest / NAMES[0] / "references/DEVICE-SAFETY.md").is_file())
+
+    def test_copied_skills_local_links(self):
+        install(self.dest, copy=True)
+        for page in self.dest.rglob("*.md"):
+            for link in re.findall(r"\]\(([^)\s]+)\)", page.read_text()):
+                if "://" in link or link.startswith(("#", "mailto:")):
+                    continue
+                target = (page.parent / link.split("#", 1)[0]).resolve()
+                self.assertTrue(target.is_relative_to(self.dest.resolve()), link)
+                self.assertTrue(target.exists(), f"{page.name}: {link}")
 
     def test_existing_is_preserved_no_partial_install(self):
         existing = self.dest / NAMES[-1]

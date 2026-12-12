@@ -2,6 +2,7 @@
 ## Unreleased — v1.0 preparation
 - Introduced vintage technical-publication presentation, chapter index, historical research extracts, credits, validation and showcase records.
 - Added reference-audio-informed development workflow and corrected the pinned BSP audio sample contract.
+- Corrected radio coexistence, profiling API, clock, storage/recovery and portable-reference claims after source audit; added copied-install link regression coverage.
 - No new release, firmware distribution or compatibility certification.
 
 ## 0.2.0 — 2026-12-12 — experimental
